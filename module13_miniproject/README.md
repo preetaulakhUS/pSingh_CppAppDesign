@@ -1,0 +1,1 @@
+This module combines the menu, CSV database, input validation, binary search, role permissions, AI advisor, and route scorer into one mini project.

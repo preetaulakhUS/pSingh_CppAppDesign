@@ -1,0 +1,1 @@
+This module implements a prototype local AI. It reads a plain sentence from the user, pulls out two Bay Area cities and a travel preference, checks the match, and outputs a transport suggestion.
